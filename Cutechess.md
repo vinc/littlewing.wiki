@@ -39,9 +39,9 @@ cutechess-cli \
 Result:
 
 ```
-Rank Name                             Elo     +/-   Games   Score   Draws
-   1 Sjaak 524                        190      10    5208   75.0%   15.1%
-   2 Little Wing v0.3.0-18-g441470e   33        9    5208   54.7%   16.2%
-   3 Sayuri 2017.09.29                -105      9    5209   35.3%   15.9%
-   4 Pigeon 1.5.1                     -107      8    5207   35.0%   25.1%
+Rank Name                              Elo     +/-   Games   Score   Draws
+   1 Sjaak 524                         190      10    5208   75.0%   15.1%
+   2 Little Wing v0.3.0-18-g441470e     33       9    5208   54.7%   16.2%
+   3 Sayuri 2017.09.29                -105       9    5209   35.3%   15.9%
+   4 Pigeon 1.5.1                     -107       8    5207   35.0%   25.1%
 ```
