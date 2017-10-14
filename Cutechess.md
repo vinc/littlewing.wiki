@@ -45,3 +45,22 @@ Rank Name                              Elo     +/-   Games   Score   Draws
    3 Sayuri 2017.09.29                -105       9    5209   35.3%   15.9%
    4 Pigeon 1.5.1                     -107       8    5207   35.0%   25.1%
 ```
+
+## Bayeselo
+
+Command:
+
+```
+echo -e "prompt off\nreadpgn games.pgn\nelo\nmm\nratings\n" | bayeselo
+```
+
+Result:
+
+```
+Rank Name                                      Elo    +    - games score oppo. draws 
+   1 Sjaak 524                                 143    6    6 11124   74%   -54   15% 
+   2 Little Wing v0.3.0-18-g441470e             22    8    8  5208   55%   -13   16% 
+   3 Little Wing v0.3.0-19-g4b2c53e-parallel    16    7    7  5917   54%   -13   16% 
+   4 Pigeon 1.5.1                              -89    5    5 11122   35%    23   25% 
+   5 Sayuri 2017.09.29                         -92    6    6 11127   36%    24   16%
+```
