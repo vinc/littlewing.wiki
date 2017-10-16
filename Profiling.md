@@ -1,3 +1,3 @@
-    $ cargo bench --no-run
+    $ cargo test --no-run
     $ perf record -g ./target/debug/littlewing
     $ perf script | stackcollapse-perf | rust-unmangle | flamegraph > flame.svg
