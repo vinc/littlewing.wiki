@@ -13,9 +13,9 @@ debug = true
 ```
 Then:
 ```
-    $ cargo build --release
-    $ perf record -g ./target/release/littlewing
-    $ perf report
+$ cargo build --release
+$ perf record -g ./target/release/littlewing
+$ perf report
 ```
 
 Use `a` in `perft report` to see the annotated source.
