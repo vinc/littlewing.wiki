@@ -4,6 +4,8 @@
     $ perf record -g ./target/debug/littlewing
     $ perf script | stackcollapse-perf | rust-unmangle | flamegraph > flame.svg
 
+See https://gist.github.com/KodrAus/97c92c07a90b1fdd6853654357fd557a
+
 ## Perft report
 
 Add the following to `Cargo.toml`:
